@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The HAT Community Project C.I.C | Happy And Thriving</title>
+<meta name="description" content="The HAT Community Project C.I.C is raising funds so more children in Worthing can access play therapy.">
+<link rel="icon" href="images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+
+<!--
+=====================================================================
+  HOW TO EDIT THIS PAGE (for the HAT team)
+=====================================================================
+  1. Look for the pencil marker:   ✏️ EDIT
+     Only the plain words next to these markers are meant to be changed.
+  2. Change the words, but leave the <angle brackets> like <p> and </p>
+     exactly as they are. Every opening tag needs its closing tag.
+  3. Everything inside the <style> block below, and everything marked
+     🚫 DO NOT EDIT, controls the design. Please leave it alone.
+  4. Photos live in the "images" folder. To swap one, upload a new
+     picture with the SAME file name (e.g. bethany.jpg).
+     Square photos work best.
+  5. Made a mistake? On GitHub, use "History" to go back.
+=====================================================================
+-->
+
+<!-- 🚫 DO NOT EDIT: design starts here -->
+<style>
+:root{
+  --yellow:#FFC20E; --teal:#12B5A6; --purple:#6B21A8; --pink:#E8317F; --blue:#1F5FBF;
+  --ink:#241A4D; --tint-teal:#E4F7F4; --tint-yellow:#FFF3C4; --tint-lilac:#F4EDFB;
+  --head:"Baloo 2","Trebuchet MS",system-ui,sans-serif;
+  --body:"Nunito","Segoe UI",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;font:400 1.0625rem/1.65 var(--body);color:var(--ink);background:#fff}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--blue)}
+:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+h1,h2,h3{font-family:var(--head);line-height:1.15;margin:0 0 .5em;color:var(--purple)}
+h1{font-size:clamp(2.2rem,6vw,3.6rem);font-weight:800}
+h2{font-size:clamp(1.8rem,4vw,2.5rem);font-weight:800}
+h3{font-size:1.4rem;font-weight:600;color:var(--ink)}
+p{margin:0 0 1em;max-width:68ch}
+.wrap{max-width:1040px;margin:0 auto;padding:0 1.25rem}
+section{padding:3.5rem 0}
+
+/* header */
+.top{padding:.75rem 0}
+.top .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.75rem 1.5rem}
+.brand{display:flex;align-items:center;gap:.75rem;text-decoration:none;color:var(--ink);font:800 1.15rem/1.1 var(--head)}
+.brand img{width:64px}
+nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.25rem 1.1rem}
+nav a{color:var(--ink);font-weight:700;text-decoration:none;padding:.3rem 0;border-bottom:3px solid transparent}
+nav a:hover{border-color:var(--yellow)}
+
+/* the hat-band stitch, used as a divider */
+.stitch{height:20px;background:var(--purple);position:relative}
+.stitch::after{content:"";position:absolute;left:0;right:0;top:9px;border-top:2px dashed rgba(255,255,255,.75)}
+
+/* hero */
+.hero{padding:2.5rem 0 3.5rem}
+.hero .wrap{display:grid;gap:2rem;align-items:center}
+.hero img{width:min(78%,340px);margin:0 auto}
+.btns{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}
+.btn{display:inline-block;padding:.75rem 1.4rem;border-radius:999px;font:700 1.05rem var(--body);text-decoration:none;border:3px solid var(--ink);color:var(--ink);background:var(--yellow)}
+.btn:hover{background:var(--ink);color:#fff}
+.btn.alt{background:#fff}
+.btn.alt:hover{background:var(--ink);color:#fff}
+.soon{display:inline-block;margin-top:1.5rem;padding:.4rem .9rem;background:var(--tint-teal);border-left:6px solid var(--teal);font-weight:700}
+
+/* launch */
+.launch{background:var(--tint-yellow)}
+.date{font:800 clamp(2.4rem,8vw,4.5rem)/1 var(--head);color:var(--pink);margin:0 0 .25em}
+.cols{display:grid;gap:1.25rem;margin-top:1.75rem}
+.box{background:#fff;border:3px dashed var(--purple);border-radius:18px;padding:1.25rem 1.5rem}
+.box p:last-child{margin:0}
+
+/* mission / why */
+.mission{background:var(--tint-lilac)}
+.mission p{font-size:1.2rem}
+.needs{list-style:none;margin:1rem 0 1.5rem;padding:0;display:flex;flex-wrap:wrap;gap:.6rem}
+.needs li{background:var(--tint-teal);border:2px solid var(--teal);border-radius:999px;padding:.35rem 1rem;font-weight:700}
+.needs li:nth-child(even){background:var(--tint-yellow);border-color:var(--yellow)}
+
+/* people */
+.people{display:grid;gap:2.5rem;margin-top:1.5rem}
+.person img{width:200px;aspect-ratio:1;object-fit:cover;border-radius:50% 50% 50% 12px;border:5px solid var(--yellow);margin-bottom:1rem}
+.person:nth-child(2) img{border-color:var(--teal);border-radius:50% 50% 12px 50%}
+
+/* contact + footer */
+.contact{background:var(--ink);color:#fff}
+.contact h2,.contact h3{color:var(--yellow)}
+.contact a{color:#fff;font-weight:700}
+.contact .cols{margin-top:1rem}
+.contact .box{background:transparent;border-color:rgba(255,255,255,.6)}
+footer{background:var(--ink);color:#fff;padding:0 0 2rem;font-size:.95rem}
+footer p{margin:0;max-width:none;opacity:.85}
+
+@media (min-width:760px){
+  .hero .wrap{grid-template-columns:1.3fr 1fr}
+  .hero img{width:100%}
+  .cols{grid-template-columns:1fr 1fr}
+  .people{grid-template-columns:1fr 1fr;gap:3rem}
+}
+</style>
+<!-- 🚫 DO NOT EDIT: design ends here -->
+</head>
+
+<body>
+
+<!-- 🚫 DO NOT EDIT: top of page and menu -->
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" id="top">
+      <img src="images/logo.png" alt="The HAT logo: a bright yellow and turquoise hat with a feather and daisies">
+      <!-- ✏️ EDIT: the organisation name shown next to the logo -->
+      <span>The HAT Community<br>Project C.I.C</span>
+    </a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#launch">Launch event</a></li>
+        <li><a href="#about">About us</a></li>
+        <li><a href="#why">Why play therapy?</a></li>
+        <li><a href="#team">Meet the team</a></li>
+        <li><a href="#support">Work with us</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<div class="stitch" aria-hidden="true"></div>
+
+<main>
+
+<!-- ============ HOME ============ -->
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <!-- ✏️ EDIT: main headline and the short introduction below it -->
+      <h1>Helping children be Happy And Thriving</h1>
+      <p>HAT stands for Happy And Thriving. We are raising funds so that more children in Worthing can have safe, consistent play therapy, whatever their family's circumstances.</p>
+      <!-- 🚫 DO NOT EDIT the layout around the buttons; you can edit the button words only -->
+      <div class="btns">
+        <a class="btn" href="#launch">Come to our launch</a>
+        <a class="btn alt" href="#support">Work with us</a>
+      </div>
+      <!-- ✏️ EDIT: this message can be changed or removed when referrals open -->
+      <p class="soon">Referrals are not open yet. Watch this space!</p>
+    </div>
+    <img src="images/logo.png" alt="">
+  </div>
+</section>
+<div class="stitch" aria-hidden="true"></div>
+
+<!-- ============ LAUNCH EVENT ============ -->
+<section class="launch" id="launch">
+  <div class="wrap">
+    <!-- ✏️ EDIT: launch event words -->
+    <h2>Save the date</h2>
+    <p class="date">30th January</p>
+    <p><strong>We are launching in Worthing!</strong> Please do consider coming along to support us and have fun.</p>
+    <p><strong>Venue and times: coming soon.</strong></p>
+    <div class="cols">
+      <div class="box">
+        <h3>Afternoon: for children</h3>
+        <p>Visit our hat creation station and make a hat of your very own.</p>
+      </div>
+      <div class="box">
+        <h3>Evening: for adults</h3>
+        <p>Join us for a fashion show and live music.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT / MISSION ============ -->
+<section class="mission" id="about">
+  <div class="wrap">
+    <!-- ✏️ EDIT: our vision -->
+    <h2>Our vision</h2>
+    <p>Our vision is a community where every child—regardless of financial hardship, trauma, or circumstance—can access safe, consistent, trauma-informed play therapy and whole-family emotional support. We aim to create a future where children feel understood, parents feel empowered, and families have the tools to heal, connect, and thrive.</p>
+    <p>Through early intervention, accessible therapeutic pathways, and strong community partnerships, we strive to reduce inequality, prevent escalation into crisis, and build a resilient, emotionally healthy generation.</p>
+    <p>Our work is focussed on fundraising and grant applications at the moment, watch this space for when we open up to referrals.</p>
+  </div>
+</section>
+<div class="stitch" aria-hidden="true"></div>
+
+<!-- ============ WHY PLAY THERAPY ============ -->
+<section id="why">
+  <div class="wrap">
+    <!-- ✏️ EDIT: words about play therapy -->
+    <h2>Why play therapy?</h2>
+    <p>Play Therapy is at the core of The HAT. As qualified play therapists we know the power that this child led intervention can have in empowering children in their confidence and understanding of their place in the world. In the future we hope to be able to offer funded sessions to children in Worthing.</p>
+    <p>Play therapy is a child led approach using creative mediums such as clay, sand tray, movement, music, storytelling and much more to meet a child where they are and connect with them using their language of play. In the same way adults access therapy to process difficulty in their life or to better get to know themselves, play therapy uses playfulness as a route into the same sort of work.</p>
+    <p>We work with a range of referral needs such as:</p>
+    <!-- ✏️ EDIT: each <li>…</li> line is one bubble. Add, remove or reword whole lines. -->
+    <ul class="needs">
+      <li>Parental separation</li>
+      <li>Bereavement</li>
+      <li>A traumatic event</li>
+      <li>Challenges at school</li>
+      <li>Friendships</li>
+      <li>Regulation</li>
+      <li>Anxiety</li>
+      <li>Understanding an SEND diagnosis and what it means</li>
+    </ul>
+    <p>This is not a conclusive list because we know each child is an individual with a unique perspective and complexity. That’s why we follow their lead.</p>
+    <p>We mostly work 1 to 1 but also work in groups. And we hope to offer workshops where we can support parents or professionals using the approaches we know work well. We know that the biggest impact on a child life comes from working as a part of the team around them.</p>
+  </div>
+</section>
+<div class="stitch" aria-hidden="true"></div>
+
+<!-- ============ MEET THE TEAM ============ -->
+<section class="mission" id="team">
+  <div class="wrap">
+    <h2>Meet the team</h2>
+    <div class="people">
+
+      <!-- ✏️ EDIT: Bethany. To change her photo, replace images/bethany.jpg -->
+      <article class="person">
+        <img src="images/bethany.jpg" alt="Bethany, play therapist">
+        <h3>Bethany</h3>
+        <p>Hi, I'm Bethany! I've worn many hats throughout my career, learning from different approaches and holding different roles in the lives of the children I've had the privilege of getting to know.</p>
+        <p>I started in nurseries, completed my degree in Early Childhood Studies, and went on to work as a nanny, in a SEND school for children with complex disabilities, and as a Family Support Worker. Where I met Caroline!</p>
+        <p>I started training as a Play Therapist in 2019, qualified in 2023 and have since built my private practice, Dragonfly Play Therapy. I love how Play Therapy gives children the space and time to go entirely at their own pace, learning new things about themselves. It has taught me so much about patience, gentleness and just how powerful children are.</p>
+        <p>However, I've come across barriers time and time again. PTUK, my registered body, generates anonymised data showing an improvement rate for over 80% of children, yet it still feels far too difficult for some children to access Play Therapy.</p>
+        <p>Through working with schools, parents, family support workers and other professionals, I hear wonderful things about the strides children have made, whether in their confidence, regulation or ability to reach for new dreams. But the same issue keeps arising: funding.</p>
+        <p>Caroline and I connected around this issue and, because of her tenacity, we've made big moves forward in starting something to help address these barriers.</p>
+        <p>We hope the HAT Community Project will grow to serve the needs of our community. At its core, it's for the children in our community. We can't wait to focus on applying for grants, fundraising and connecting with existing projects.</p>
+        <p>It's so fun to be trying on this new hat. I think it looks good on us!</p>
+      </article>
+
+      <!-- ✏️ EDIT: Caroline. To change her photo, replace images/caroline.jpg -->
+      <article class="person">
+        <img src="images/caroline.jpg" alt="Caroline, play therapist">
+        <h3>Caroline</h3>
+        <p>My name is Caroline, I am mum to two wonderful children (despite being adults always my children) and I have worked with children for over 35 years and that really makes me sound old lol. I have always been passionate about supporting children and allowing them the time to be children.</p>
+        <p>I love learning and 4 years ago I started to train as a play therapist, and also wished I had done this sooner. I love how Play therapy gives a child time to be themselves, feel safe and use play as a language to explore their lived experiences.</p>
+        <p>Imagine my disappointment to find that this fantastic support for children's mental health relied on funding that is not readily available, and that schools, health and social care recognise the value of play therapy but cannot fund it. This means that families in need but cannot afford this therapeutic service do not have access. Parents if they can pay privately for play therapy and it has enormous benefits.</p>
+        <p>With this revelation Bethany and I got together and with the same ethical mindset and passion to bring Play therapy to those in need we are bringing to life The HAT community project C.I.C we hope that we can raise funds from grants, donations and look out for fun fundraisers, this will then fund play therapists to support children in need and that the children will be Happy And Thriving.</p>
+        <p>Look out for fundraisers that will include dancing, one of my favourite hobbies, and I will have to include sewing somewhere another hobby. But most definitely will include hats as I love to wear a hat!</p>
+      </article>
+
+    </div>
+  </div>
+</section>
+<div class="stitch" aria-hidden="true"></div>
+
+<!-- ============ WORK WITH US ============ -->
+<section id="support">
+  <div class="wrap">
+    <!-- ✏️ EDIT: ways to work together -->
+    <h2>Ways we can work together</h2>
+    <p>If you’d like to support what we’re building then please reach out! Whether this is help with fundraising or longer-term sponsorship we’d love to connect. We have a corporate sponsorship outline we can send your way.</p>
+    <p>We want our community in Worthing to work together to forward the work of The HAT!</p>
+    <div class="btns"><a class="btn" href="#contact">Get in touch</a></div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>Contact us</h2>
+    <p>We’d love to hear from you.</p>
+    <div class="cols">
+      <!-- ✏️ EDIT: replace BOTH copies of the email address in each box (the one after "mailto:" and the one shown on the page) -->
+      <div class="box">
+        <h3>General enquiries and updates</h3>
+        <p><a href="mailto:ADD-EMAIL-HERE@example.com">ADD-EMAIL-HERE@example.com</a></p>
+      </div>
+      <div class="box">
+        <h3>Sponsorship and fundraising</h3>
+        <p><a href="mailto:ADD-EMAIL-HERE@example.com">ADD-EMAIL-HERE@example.com</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="stitch" aria-hidden="true"></div>
+  <div class="wrap" style="padding-top:1.25rem">
+    <!-- ✏️ EDIT: footer words (add the company number here if wanted) -->
+    <p>© The HAT Community Project C.I.C. Happy And Thriving.</p>
+  </div>
+</footer>
+
+</body>
+</html>
